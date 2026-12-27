@@ -35,7 +35,7 @@ bashmemo never executes anything on its own. It only displays commands and adds 
 
 ## Requirements
 
-- **Bash.** The scripts use Bash-specific features such as `history -s`, so zsh and other shells are not supported.
+- **Bash.** The scripts use Bash-specific features such as `history -s`, so zsh and other shells are not supported. For zsh, use [zshmemo](https://github.com/yukiho72/zshmemo).
 - `git` (for installation).
 - Optional: the `column` command, which shows memo lists in multiple columns. Without it, lists are shown one name per line.
 
@@ -246,7 +246,7 @@ Because the scripts run inside your interactive shell (via `source`), setting th
 - **The memo is displayed, but ↑ doesn't recall its commands** — the script was probably executed directly (`bash load_memo.sh`). Use the aliases, or `source` the script.
 - **`@@` opened an unfamiliar editor** — that's `vi` (quit with `Esc`, then `:q!`). Set `EDITOR=nano` (or your favorite editor) in `~/.bashrc`.
 - **My memos seem to have vanished** — bashmemo only looks in the current `MEMOFILES_DIR`. Check it with `echo "$MEMOFILES_DIR"`, and move your memo files there if you changed it.
-- **Does it work with zsh?** — No, bashmemo is Bash-only.
+- **Does it work with zsh?** — No, bashmemo is Bash-only. Use [zshmemo](https://github.com/yukiho72/zshmemo), the zsh edition with the same commands and memo format.
 
 ## License
 

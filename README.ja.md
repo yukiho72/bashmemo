@@ -35,7 +35,7 @@ bashmemo がコマンドを勝手に実行することはありません。行�
 
 ## 動作環境
 
-- **Bash** 専用です。`history -s` など Bash 固有の機能を使っているため、zsh などほかのシェルでは動きません。
+- **Bash** 専用です。`history -s` など Bash 固有の機能を使っているため、zsh などほかのシェルでは動きません。zsh では [zshmemo](https://github.com/yukiho72/zshmemo) を使ってください。
 - インストールに `git` を使います。
 - 任意: `column` コマンドがあると、メモ一覧が複数列で表示されます(なければ 1 行 1 件で表示されます)。
 
@@ -246,7 +246,7 @@ free -h
 - **メモは表示されるのに ↑ でコマンドが出てこない** — スクリプトを直接実行(`bash load_memo.sh`)した可能性があります。alias か `source` 経由で実行してください。
 - **`@@` で見慣れないエディタが開いた** — それは `vi` です(`Esc` のあと `:q!` で終了できます)。`~/.bashrc` で `EDITOR=nano` など好みのエディタを設定してください。
 - **メモが見当たらなくなった** — bashmemo は現在の `MEMOFILES_DIR` だけを見ます。`echo "$MEMOFILES_DIR"` で保存先を確認し、変更した場合はメモファイルを移動してください。
-- **zsh でも使える?** — いいえ、bashmemo は Bash 専用です。
+- **zsh でも使える?** — いいえ、bashmemo は Bash 専用です。zsh では、コマンドもメモの形式も同じ zsh 版の [zshmemo](https://github.com/yukiho72/zshmemo) を使ってください。
 
 ## ライセンス
 
