@@ -57,7 +57,9 @@ _save_memo_edit() {
 
   local memo="$path/$memoname"
 
-  ${EDITOR:-vi} "$memo"
+  # Let a child shell parse $EDITOR like a command line, so that options
+  # ("code --wait") and quoted paths with spaces both work.
+  bash -c "${EDITOR:-vi} \"\$1\"" bash "$memo"
 }
 
 _save_memo_append_usage() {

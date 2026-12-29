@@ -230,7 +230,7 @@ The repository ships with a few samples so you can try bashmemo immediately:
 | Variable | Default | Description |
 | --- | --- | --- |
 | `MEMOFILES_DIR` | `memofiles/` next to the scripts | Where memo files live. `@@` creates the directory automatically if it is missing. |
-| `EDITOR` | `vi` | Editor launched by `@@`. |
+| `EDITOR` | `vi` | Editor launched by `@@`. Options are allowed, as in `code --wait`. Quote a path that contains spaces or backslashes: `EDITOR='"/path/to/my editor" --wait'`. |
 | `BASHMEMO_APPEND_ALIAS` | `@+` | Alias name of the append feature. When `@+` looks up the previous history entry, entries starting with this name are skipped as its own invocations. Set it if you renamed the alias. |
 | `BASHMEMO_LOAD_ALIAS` | `@` | Alias name of the load feature. Used as the prefix of the candidate commands (`@ <name>`) pushed to history when several memos match. Set it if you renamed the alias. |
 
